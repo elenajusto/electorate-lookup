@@ -15,3 +15,9 @@ outputs:
 - local electorate and current MP
 - state electorate and current MP
 - federal electorate and current MP
+
+## details
+- gnaf:
+    - national database that maps street addresses into latitude and longtiude coordinates
+    - use gnaf to convert a street address into lat/long
+    - use lat/long to see where it falls on an electoral map
